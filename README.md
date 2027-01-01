@@ -112,13 +112,13 @@ Dashboard Features
 ## Dashboard Screenshots
 
 ### 1. Dashboard Overview
-![Dashboard Overview](docs/images/Dashboard%20Overview%20.jpg)
+![Dashboard Overview](images/Dashboard%20Overview%20.jpg)
 
 ### 2. Forecast Visualization
-![Forecast Visualization](docs/images/Forecast%20Visualisation%20.jpg)
+![Forecast Visualization](images/Forecast%20Visualisation%20.jpg)
 
 ### 3. Model Performance Comparison
-![Model Performance Comparison](docs/images/Model%20Performance%20Comparison%20.jpg)
+![Model Performance Comparison](images/Model%20Performance%20Comparison%20.jpg)
 
 The project was developed using Python and the following technologies:
 
